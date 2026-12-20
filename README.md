@@ -5,6 +5,7 @@ A project repository for leet-Code-prob-zigzag-.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `zigzag.php`
